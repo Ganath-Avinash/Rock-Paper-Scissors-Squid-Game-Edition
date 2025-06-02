@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors V-1.11</title>
+    <link rel="icon" href="assets/w.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <audio src="assets/w.mp3" id="w" hidden></audio>
+    <audio src="assets/l.mp3" id="l" hidden></audio>
+    <div class="ovee" id="ovee">
+        <center>
+        <h1 style="font-size: 5.5vh;">Rock Paper Scissors</h1>
+        <h1 style="font-size: 3.2vh;">Squid Game Version RPS -1</h1>
+        <h2 style="font-size: 3.2vh;">Rules: </h2>
+        <h3 style="font-size: 2.5vh;font-weight: normal;">1. Choose 2 options</h3>
+        <h3 style="font-size: 2.5vh;font-weight: normal;">2. See Opponent's options</h3>
+        <h3 style="font-size: 2.5vh;font-weight: normal;">3. Choose one of your option wisely</h3>
+        <h3 style="font-size: 2.5vh;font-weight: normal;">4. First to 5 point Wins !</h3><br>
+        <button  style="font-size: 2.5vh;" onclick="openss()" class="kk">Continue</button>
+        <footer style="position: fixed;bottom: 1%;background-color: rgba(255, 255, 255, 0.272);width: 100%;padding: 10px;">
+        &copy; 2025 All Rights Reserved By Wits & Bytes.
+        </footer>
+        </center>
+    </div>
+    <div id="overlay" class="overlay">
+        <div style="padding: 60px;background-color: white;"><center>
+            <h1 id="winner">You Win !!</h1><br>
+            <button onclick="fn()" class="kk"><i class="fa fa-bolt" aria-hidden="true"></i>&ThickSpace;&ThickSpace;&ThickSpace;Play Again?</button>
+        </center>
+    </div>
+    </div>
+    <center>
+    <div id="main" class="main" style="background-color: white;">
+    <h1 style="display: inline;">PC Score: <h1 style="display: inline;" id="ops">0</h1></h1><br><br><br>
+    <table>
+        <tr>
+            <td><p style="display: inline;">P1 Choice: &ThickSpace;&ThickSpace;&ThickSpace;</p></td><td><img style="display: inline;" id="oim" src="assets/qn.png"><br></td><td><img style="display: inline;" id="oim1" src="assets/qn.png"><br></td>
+        </tr>
+        <tr>
+            <td><br></td>
+        </tr>
+        <tr>
+            <td><p style="display: inline;">P2 Choice: &ThickSpace;&ThickSpace;&ThickSpace;</p></td><td><img style="display: inline;"  onclick="mm()" id="mim" src="assets/qn.png"></td><td><img  onclick="mm1()" style="display: inline;" id="mim1" src="assets/qn.png"><br></td>
+        </tr>
+    </table>
+    <br><br>
+    <h3 id="change">Options:</h3><br>
+    <div id="all">
+        <img class="k" src="assets/rock.png" onclick="rock()" id="1">
+        <img class="k" src="assets/paper.png" onclick="pap()" id="2">
+        <img class="k" src="assets/scissors.png" onclick="scc()" id="3">
+    </div><br><br>
+    <h1 style="display: inline;">Your Score: <h1 style="display: inline;" id="mps">0</h1></h1>
+    </div>
+    </center>
+    <script src="main.js"></script>
+</body>
+</html>

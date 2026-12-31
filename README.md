@@ -8,6 +8,6 @@ Rock paper scissors with the "minus one" rule, made famous by a TV series.
 
 The choice in step 3 is what makes it a game of tactics instead of luck.
 
-**Play:** download the repository and open `index.html` in a browser. Plain HTML, CSS and JavaScript.
+**[Play it in your browser](https://ganath-avinash.github.io/Rock-Paper-Scissors-Squid-Game-Edition/)**, or download the repository and open `index.html`. Plain HTML, CSS and JavaScript.
 
 An unofficial fan project, based on my [simple version](https://github.com/Ganath-Avinash/Rock-Paper-Scissors-Game). Made by [Ganath Avinash](https://github.com/Ganath-Avinash).
